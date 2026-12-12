@@ -13,6 +13,8 @@ npm run dev
 
 打开 Vite 显示的本地地址即可。发布静态站点时运行 `npm run build`，再将 `dist/` 部署到任意静态托管服务。
 
+推送到 GitHub 仓库的 `main` 分支后，GitHub Actions 会自动构建并发布到 GitHub Pages。首次发布时，工作流会尝试启用 Pages。成功部署后可通过 `https://pingpingan72-ai.github.io/free-cloud-ai-assistant/` 访问。
+
 ## 模型路由
 
 - 页面读取 AI Horde 当前在线的聊天模型，并根据实时队列工作量与在线工作者数量排序。
